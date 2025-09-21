@@ -1,3 +1,11 @@
+* [What is it]()
+* [What is Kotlin Multi Platform(KMP)]()
+* [What is Compose Multi Platform(CMP)]()
+* [How the KMP & CMP transform the code to native specific code]()
+* [Limitations of KMP]()
+
+---------
+
 # `What is it`
 * Many times, we are building applications for multiple platforms. However, the functionality remains the same across all platforms.
 * Now, each platform has its own native way of building the application. Android, IOS, Windows-Desktop, Mac-Desktop, LinuxDesktop.. Etc..
