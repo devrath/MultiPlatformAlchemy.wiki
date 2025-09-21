@@ -1,8 +1,8 @@
-* [What is it]()
-* [What is Kotlin Multi Platform(KMP)]()
-* [What is Compose Multi Platform(CMP)]()
-* [How the KMP & CMP transform the code to native specific code]()
-* [Limitations of KMP]()
+* [`What is it`](https://github.com/devrath/MultiPlatformAlchemy/wiki/What-is-kotlin-multi-platform#what-is-it)
+* [`What is Kotlin Multi Platform(KMP)`](https://github.com/devrath/MultiPlatformAlchemy/wiki/What-is-kotlin-multi-platform#what-is-kotlin-multi-platformkmp)
+* [`What is Compose Multi Platform(CMP)`](https://github.com/devrath/MultiPlatformAlchemy/wiki/What-is-kotlin-multi-platform#what-is-compose-multi-platformcmp)
+* [`How the KMP & CMP transform the code to native specific code`](https://github.com/devrath/MultiPlatformAlchemy/wiki/What-is-kotlin-multi-platform#how-the-kmp--cmp-transform-the-code-to-native-specific-code)
+* [`Limitations of KMP`](https://github.com/devrath/MultiPlatformAlchemy/wiki/What-is-kotlin-multi-platform#limitations-of-kmp)
 
 ---------
 
