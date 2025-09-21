@@ -20,9 +20,29 @@
 * In `CMP`, we write the business logic and UI using kotlin, and we will be able to build two separate applications from it for Android/iOS, respectively.
 
 
-
-
 # `What is Compose Multi Platform(CMP)`
 * CMP is kind of an add-on to KMP 
 * Compose itself a modern way of building UI components in Android.
 * With CMP we can build for Multiple platforms also.
+
+
+
+# `How the KMP & CMP transform the code to native specific code`
+
+<img width="663" height="533" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/d7e41e53-be4d-4f3e-a0e4-df51fbfcc6d9" />
+
+* In KMP transforms 
+  * Android ---> ByteCode
+  * IOS -------> NativeBinaries
+* This is very different, for example, `Flutter` also compiles to native code, which runs on a native platform.  
+* But in `Flutter`, there would be a bridge layer that translates from Flutter to native code.
+* In `Flutter`, we cannot call system API's directly like how we would call in `KMP` --------------> This is the big advantage because of which we get more performant apps.
+
+
+# `Limitations of KMP`
+* We can only use `kotlin` libraries inside a `KMP` project.
+* So if you have a Java library, it can't be used in IOS, but it can only be used for Android.
+
+
+
+
